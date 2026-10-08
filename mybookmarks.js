@@ -119,6 +119,7 @@ const bookmarks = `# Personale 🧑‍🦲
 - [S.O.F.I.A.](https://sofia.istruzione.it/)
 - [Scuola futura](https://scuolafutura.pubblica.istruzione.it/)
 - [NoiPA](https://noipa.mef.gov.it/cl/web/guest/home)
+- [PEI Digitale](https://iam.pubblica.istruzione.it/iam-ssum/sso/login?goto=https%3A%2F%2Fmiurjb20.pubblica.istruzione.it%3A443%2FGAD%2FAccessoLogin_initExt)
 
 ## Università
 - [Pegaso](https://lms.pegaso.multiversity.click/)
