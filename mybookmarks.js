@@ -252,6 +252,7 @@ const bookmarks = `# Personale 🧑‍🦲
 ## Lavagne
 - [Excalidrae](https://excalidraw.com/)
 - [DrawChat](https://draw.chat)
+- [MiaBoard](https://script.google.com/macros/s/AKfycbxOIuKw7ZnuRcmpgvAKNdz2-pQNko_O4x45n6FTQapmEsd75i8Q0XK29CEXVA1ix4JS/exec)
 
 ## Quiz e Valutazione interattiva
 - [Kahoot!](https://kahoot.it/)
