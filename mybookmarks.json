@@ -1,0 +1,778 @@
+{
+  "Personale 🧑‍🦲": {
+    "Ricerca": [
+      {
+        "title": "Startpage",
+        "url": "https://www.startpage.com/"
+      },
+      {
+        "title": "Qwant",
+        "url": "https://www.qwant.com/"
+      },
+      {
+        "title": "Swisscows",
+        "url": "https://swisscows.com/it"
+      },
+      {
+        "title": "Searxng",
+        "url": "https://searxng.devol.it/"
+      },
+      {
+        "title": "DuckDuckGo",
+        "url": "https://duckduckgo.com/"
+      },
+      {
+        "title": "Google",
+        "url": "https://www.google.com/"
+      },
+      {
+        "title": "Yahoo",
+        "url": "https://it.search.yahoo.com/"
+      }
+    ],
+    "Google": [
+      {
+        "title": "Account",
+        "url": "https://myaccount.google.com/"
+      },
+      {
+        "title": "YouTube",
+        "url": "https://www.youtube.com/"
+      },
+      {
+        "title": "Keep",
+        "url": "https://keep.google.com/"
+      },
+      {
+        "title": "GDrive",
+        "url": "https://drive.google.com/"
+      },
+      {
+        "title": "Calendar",
+        "url": "https://calendar.google.com/"
+      },
+      {
+        "title": "Maps",
+        "url": "https://www.google.com/maps"
+      },
+      {
+        "title": "Meet",
+        "url": "https://meet.google.com/"
+      },
+      {
+        "title": "Translate",
+        "url": "https://translate.google.com/"
+      },
+      {
+        "title": "Contacts",
+        "url": "https://contacts.google.com/"
+      },
+      {
+        "title": "Script",
+        "url": "https://script.google.com/"
+      }
+    ],
+    "Social": [
+      {
+        "title": "WhatsApp",
+        "url": "https://web.whatsapp.com/"
+      },
+      {
+        "title": "Telegram",
+        "url": "https://web.telegram.org"
+      }
+    ],
+    "Cloud": [
+      {
+        "title": "GDrive",
+        "url": "https://drive.google.com/drive/my-drive"
+      },
+      {
+        "title": "Pcloud",
+        "url": "https://www.pcloud.com/it/"
+      },
+      {
+        "title": "pCloud share",
+        "url": "http://tinyurl.com/share-pcloud-ciro"
+      },
+      {
+        "title": "OneDrive",
+        "url": "https://onedrive.live.com/login"
+      },
+      {
+        "title": "Koofr",
+        "url": "https://app.koofr.net/"
+      },
+      {
+        "title": "Disroot",
+        "url": "https://cloud.disroot.org"
+      }
+    ],
+    "Email": [
+      {
+        "title": "Gmail",
+        "url": "https://mail.google.com/mail/u/0/#inbox"
+      },
+      {
+        "title": "Outlook",
+        "url": "https://outlook.live.com/mail/0/"
+      },
+      {
+        "title": "Yahoo",
+        "url": "https://login.yahoo.com/"
+      },
+      {
+        "title": "Pec mail",
+        "url": "https://webmail.pec.it/"
+      },
+      {
+        "title": "Domicilio digitale",
+        "url": "https://domiciliodigitale.gov.it/dgit/home/public/#!/home"
+      },
+      {
+        "title": "Disroot",
+        "url": "https://webmail.disroot.org"
+      }
+    ],
+    "Shop": [
+      {
+        "separator": "Pagamenti"
+      },
+      {
+        "title": "UniCredit Banca",
+        "url": "https://www.unicredit.it/it/privati.html"
+      },
+      {
+        "title": "Poste Ita",
+        "url": "https://www.poste.it/"
+      },
+      {
+        "title": "PayPal",
+        "url": "https://www.paypal.com/it/signin"
+      },
+      {
+        "title": "EdisonEnergia",
+        "url": "https://www.edisonenergia.it/login"
+      },
+      {
+        "separator": "Tech e Auto"
+      },
+      {
+        "title": "Amazon",
+        "url": "https://www.amazon.it/"
+      },
+      {
+        "title": "AutoDoc",
+        "url": "https://www.auto-doc.it"
+      },
+      {
+        "separator": "Vestiti"
+      },
+      {
+        "title": "Cotton&Silk",
+        "url": "https://www.cottonsilk.it/it"
+      },
+      {
+        "title": "Privalia",
+        "url": "https://it.privalia.com/gr/home/default"
+      },
+      {
+        "title": "Zalando",
+        "url": "https://www.zalando.it"
+      },
+      {
+        "title": "Uniquo",
+        "url": "https://www.uniqlo.com"
+      },
+      {
+        "title": "H&M",
+        "url": "https://www2.hm.com/it_it/index.html"
+      },
+      {
+        "title": "Reinold's Fashion SGG",
+        "url": "https://www.reinolds.it/web/"
+      },
+      {
+        "title": "UPIM",
+        "url": "https://www.upim.com"
+      },
+      {
+        "separator": "Sim Mobile"
+      },
+      {
+        "title": "iliad",
+        "url": "https://www.iliad.it/account/"
+      },
+      {
+        "title": "ho. Mobile",
+        "url": "https://www.ho-mobile.it/login.html"
+      }
+    ],
+    "IA": [
+      {
+        "title": "Google Gemini",
+        "url": "https://gemini.google.com/app"
+      },
+      {
+        "title": "Claude",
+        "url": "https://claude.ai/"
+      },
+      {
+        "title": "ChatGPT",
+        "url": "https://chatgpt.com/"
+      },
+      {
+        "title": "Perplexity",
+        "url": "https://www.perplexity.ai/"
+      },
+      {
+        "title": "DeepSeek",
+        "url": "https://chat.deepseek.com/"
+      },
+      {
+        "title": "Qwen Chat",
+        "url": "https://chat.qwen.ai/"
+      },
+      {
+        "title": "Z.ai Chat",
+        "url": "https://chat.z.ai/"
+      },
+      {
+        "title": "NotebookLM",
+        "url": "https://notebook.google.com"
+      }
+    ],
+    "Notizie": [
+      {
+        "title": "Ansa",
+        "url": "https://www.ansa.it/"
+      },
+      {
+        "title": "Il Post",
+        "url": "https://www.ilpost.it/"
+      },
+      {
+        "title": "la Repubblica",
+        "url": "https://www.repubblica.it/"
+      },
+      {
+        "title": "L'Indipendente",
+        "url": "https://www.lindipendente.online/"
+      }
+    ]
+  },
+  "Scuola 🏫": {
+    "Google scuola": [
+      {
+        "title": "Google",
+        "url": "https://www.google.com/"
+      },
+      {
+        "title": "Classroom",
+        "url": "https://classroom.google.com/"
+      },
+      {
+        "title": "Google Meet",
+        "url": "https://meet.google.com/"
+      }
+    ],
+    "Impegni": [
+      {
+        "title": "Tasks",
+        "url": "https://tasks.google.com/tasks/"
+      },
+      {
+        "title": "Google Calendar",
+        "url": "https://calendar.google.com/"
+      }
+    ],
+    "Registro elettronico": [
+      {
+        "title": "Portale Argo",
+        "url": "https://www.portaleargo.it/"
+      },
+      {
+        "title": "Argo didUP",
+        "url": "https://www.portaleargo.it/voti/"
+      },
+      {
+        "title": "Classeviva",
+        "url": "https://web.spaggiari.eu/home/app/default/login.php"
+      }
+    ],
+    "Email scuola": [
+      {
+        "title": "Outlook scuola",
+        "url": "https://outlook.live.com/mail/0/"
+      },
+      {
+        "title": "Pec email",
+        "url": "https://webmail.pec.it/"
+      },
+      {
+        "title": "Domicilio digitale",
+        "url": "https://domiciliodigitale.gov.it/dgit/home/public/#!/home"
+      }
+    ],
+    "Notizie Scuola": [
+      {
+        "title": "Normativa Inclusione",
+        "url": "https://www.normativainclusione.it/"
+      },
+      {
+        "title": "Orizzonte Scuola",
+        "url": "https://www.orizzontescuola.it/"
+      },
+      {
+        "title": "Tecnica della Scuola",
+        "url": "https://www.tecnicadellascuola.it/"
+      },
+      {
+        "title": "Obiettivo Scuola",
+        "url": "https://www.obiettivoscuola.it/"
+      },
+      {
+        "title": "Tuttoscuola",
+        "url": "https://www.tuttoscuola.com/"
+      },
+      {
+        "title": "USR Sicilia",
+        "url": "https://ag.usr.sicilia.it/tutte-le-news/"
+      }
+    ],
+    "Ministero Istruzione": [
+      {
+        "title": "MIM",
+        "url": "https://www.mim.gov.it/"
+      },
+      {
+        "title": "Area riservata MIM",
+        "url": "https://iam.pubblica.istruzione.it/iam-areariservata-web"
+      },
+      {
+        "title": "Carta del Docente",
+        "url": "https://www.cartadeldocente.istruzione.it/"
+      },
+      {
+        "title": "Indire Inclusione",
+        "url": "https://inclusione.indire.it/"
+      },
+      {
+        "title": "Istanze OnLine",
+        "url": "https://www.istruzione.it/polis/Istanzeonline.htm"
+      },
+      {
+        "title": "Fascicolo Digitale",
+        "url": "https://fascicolodigitale.istruzione.gov.it/"
+      },
+      {
+        "title": "S.O.F.I.A.",
+        "url": "https://sofia.istruzione.it/"
+      },
+      {
+        "title": "Scuola futura",
+        "url": "https://scuolafutura.pubblica.istruzione.it/"
+      },
+      {
+        "title": "NoiPA",
+        "url": "https://noipa.mef.gov.it/cl/web/guest/home"
+      },
+      {
+        "title": "PEI Digitale",
+        "url": "https://iam.pubblica.istruzione.it/iam-ssum/sso/login?goto=https%3A%2F%2Fmiurjb20.pubblica.istruzione.it%3A443%2FGAD%2FAccessoLogin_initExt"
+      }
+    ],
+    "Università": [
+      {
+        "title": "Pegaso",
+        "url": "https://lms.pegaso.multiversity.click/"
+      },
+      {
+        "title": "Portale ANIS",
+        "url": "https://www.anis.mur.gov.it/"
+      },
+      {
+        "title": "Mnemosine Formazione",
+        "url": "https://www.formazionedocenti.it"
+      }
+    ],
+    "IA Scuola": [
+      {
+        "title": "MagicSchool AI",
+        "url": "https://app.magicschool.ai/tools"
+      },
+      {
+        "title": "Teachable Machine",
+        "url": "https://teachablemachine.withgoogle.com/"
+      },
+      {
+        "title": "Minerva Education",
+        "url": "https://minervaeducationai.it"
+      }
+    ],
+    "Formazione": [
+      {
+        "title": "CFI-Scuola",
+        "url": "https://corsi.cfiscuola.it"
+      },
+      {
+        "title": "LearnIN-Spaggiari",
+        "url": "https://fad.euservice.it"
+      }
+    ]
+  },
+  "Italiano 🇮🇹": {
+    "Sinonimi": [
+      {
+        "title": "Dizy Sinonimi",
+        "url": "https://www.dizy.com/it/sinonimi/"
+      },
+      {
+        "title": "Sinonimi-Contrari",
+        "url": "https://www.sinonimi-contrari.it/"
+      },
+      {
+        "title": "Virgilio Sapere",
+        "url": "https://sapere.virgilio.it/parole/sinonimi-e-contrari/"
+      }
+    ],
+    "Dizionario": [
+      {
+        "title": "Dizy",
+        "url": "https://www.dizy.com/"
+      },
+      {
+        "title": "Treccani",
+        "url": "https://www.treccani.it/vocabolario/"
+      },
+      {
+        "title": "Dizionario Repubblica",
+        "url": "https://dizionari.repubblica.it/italiano.html"
+      },
+      {
+        "title": "Sapere",
+        "url": "https://www.sapere.it/sapere/dizionari.html"
+      },
+      {
+        "title": "De Mauro",
+        "url": "https://dizionario.internazionale.it/"
+      }
+    ],
+    "Grammatica": [
+      {
+        "title": "Grammatica pratica",
+        "url": "https://grammatica-italiana.dossier.net/"
+      },
+      {
+        "title": "La Grammatica Italiana",
+        "url": "https://www.lagrammaticaitaliana.it/"
+      }
+    ],
+    "Coniugazione": [
+      {
+        "title": "Coniugazione",
+        "url": "https://www.coniugazione.it/"
+      },
+      {
+        "title": "Italian-Verbs",
+        "url": "https://www.italian-verbs.com/verbi-italiani.php"
+      },
+      {
+        "title": "Reverso",
+        "url": "https://coniugazione.reverso.net/coniugazione-italiano.html"
+      }
+    ]
+  },
+  "Libri 📚": {
+    "Kindle": [
+      {
+        "title": "Invia a Kindle",
+        "url": "https://www.amazon.it/sendtokindle"
+      },
+      {
+        "title": "Gestione dispositivi",
+        "url": "https://www.amazon.it/hz/mycd/digital-console/alldevices"
+      },
+      {
+        "title": "Kindle Library",
+        "url": "https://read.amazon.com/kindle-library"
+      }
+    ],
+    "Epub": [
+      {
+        "title": "PDF to EPUB",
+        "url": "https://www.epub.to/pdf-epub/"
+      },
+      {
+        "title": "Bookize",
+        "url": "https://www.bookize.com/it/pdf-to-epub/"
+      },
+      {
+        "title": "ACSM Converter",
+        "url": "https://www.acsmconverter.com/"
+      },
+      {
+        "title": "Convertio AZW3",
+        "url": "https://convertio.co/it/azw3-epub/"
+      }
+    ],
+    "Librerie": [
+      {
+        "title": "IBS",
+        "url": "https://www.ibs.it/"
+      },
+      {
+        "title": "Feltrinelli",
+        "url": "https://www.lafeltrinelli.it/"
+      },
+      {
+        "title": "Mondadori",
+        "url": "https://www.mondadoristore.it/"
+      },
+      {
+        "title": "HOEPLI",
+        "url": "https://www.hoepli.it/"
+      },
+      {
+        "title": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/"
+      }
+    ],
+    "Dizionari": [
+      {
+        "title": "reader.dict",
+        "url": "https://www.reader-dict.com/it/download/it"
+      }
+    ]
+  },
+  "APP 💽": {
+    "PC": [
+      {
+        "title": "IPLeak",
+        "url": "https://ipleak.net/"
+      },
+      {
+        "title": "VirusTotal",
+        "url": "https://www.virustotal.com/gui/home/upload"
+      },
+      {
+        "title": "Speedtest",
+        "url": "https://www.speedtest.net/it"
+      },
+      {
+        "title": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com/"
+      },
+      {
+        "title": "Intelligence X",
+        "url": "https://intelx.io/"
+      },
+      {
+        "title": "XPPen Drivers",
+        "url": "https://www.xp-pen.com/download/star-g640.html"
+      }
+    ],
+    "PortableApp": [
+      {
+        "title": "Flathub",
+        "url": "https://flathub.org/it"
+      },
+      {
+        "title": "AppImages hub",
+        "url": "https://appimage.github.io/"
+      },
+      {
+        "title": "PortableApps",
+        "url": "https://portableapps.com/apps"
+      }
+    ],
+    "Linux": [
+      {
+        "title": "KOReader",
+        "url": "https://github.com/koreader/koreader/releases"
+      },
+      {
+        "title": "Ventoy",
+        "url": "https://github.com/ventoy/Ventoy/releases"
+      }
+    ],
+    "Browser": [
+      {
+        "title": "MyDashboard",
+        "url": "https://github.com/cirodisalvo/bookmarks/blob/main/mybookmarks.json"
+      },
+      {
+        "title": "Addons Firefox",
+        "url": "https://addons.mozilla.org/it/firefox/"
+      },
+      {
+        "title": "Centro sviluppo",
+        "url": "https://addons.mozilla.org/it/developers/addons"
+      }
+    ],
+    "PDF Tools": [
+      {
+        "title": "iLovePDF",
+        "url": "https://www.ilovepdf.com/it"
+      },
+      {
+        "title": "PDF Candy",
+        "url": "https://pdfcandy.com/it/"
+      },
+      {
+        "title": "PDF24",
+        "url": "https://tools.pdf24.org/it/"
+      },
+      {
+        "title": "Smallpdf",
+        "url": "https://smallpdf.com/it"
+      },
+      {
+        "title": "PDF24 Immagini",
+        "url": "https://tools.pdf24.org/it/immagini-in-pdf"
+      },
+      {
+        "title": "Convert JPG to PDF",
+        "url": "https://www.convert-jpg-to-pdf.net/"
+      },
+      {
+        "title": "PDF a DOC",
+        "url": "https://pdf2doc.com/it/"
+      }
+    ],
+    "Image Tools": [
+      {
+        "title": "JS Paint",
+        "url": "https://jspaint.app/"
+      },
+      {
+        "title": "iLoveIMG",
+        "url": "https://www.iloveimg.com/"
+      },
+      {
+        "title": "Remove Background",
+        "url": "https://www.remove.bg/it/upload"
+      },
+      {
+        "title": "Disegno Matita",
+        "url": "https://www.fotoeffetti.com/cat-modificare-foto/convertire-picture-disegno-a-matita"
+      },
+      {
+        "title": "Resize Image",
+        "url": "https://www.birme.net"
+      },
+      {
+        "title": "Maskable Icon",
+        "url": "https://maskable.app/editor"
+      }
+    ],
+    "YouTube Tools": [
+      {
+        "title": "YouTube Subtitles",
+        "url": "https://www.dvdvideosoft.com/online-youtube-subtitles-download"
+      },
+      {
+        "title": "you-tldr",
+        "url": "https://www.you-tldr.com/"
+      },
+      {
+        "title": "SSYouTube",
+        "url": "https://ssyoutube.com/en811KJ/"
+      }
+    ],
+    "Converter": [
+      {
+        "title": "Online converter",
+        "url": "https://www.online-convert.com/"
+      },
+      {
+        "title": "MP3Toobox",
+        "url": "https://mp3toolbox.net/"
+      },
+      {
+        "title": "GB to MB",
+        "url": "https://www.convertunits.com/from/GB/to/MB"
+      },
+      {
+        "title": "CloudConvert",
+        "url": "https://cloudconvert.com/"
+      }
+    ],
+    "Text Tools": [
+      {
+        "title": "Replace text",
+        "url": "https://www.unit-conversion.info/texttools/replace-text/#data"
+      },
+      {
+        "title": "Add prefix",
+        "url": "https://www.unit-conversion.info/texttools/add-prefix-into-line/#data"
+      },
+      {
+        "title": "CSV To HTML",
+        "url": "https://www.convertcsv.com/csv-to-html.htm"
+      },
+      {
+        "title": "HTML5 Editor",
+        "url": "https://html5-editor.net/"
+      }
+    ]
+  },
+  "Education 🎓": {
+    "Lavagne": [
+      {
+        "title": "Excalidrae",
+        "url": "https://excalidraw.com/"
+      },
+      {
+        "title": "DrawChat",
+        "url": "https://draw.chat"
+      },
+      {
+        "title": "ClasseBoard",
+        "url": "https://script.google.com/macros/s/AKfycbxOIuKw7ZnuRcmpgvAKNdz2-pQNko_O4x45n6FTQapmEsd75i8Q0XK29CEXVA1ix4JS/exec"
+      }
+    ],
+    "Quiz e Valutazione interattiva": [
+      {
+        "title": "Kahoot!",
+        "url": "https://kahoot.it/"
+      },
+      {
+        "title": "Quizziz",
+        "url": "https://wayground.com"
+      },
+      {
+        "title": "Socrative",
+        "url": "https://www.socrative.com/"
+      },
+      {
+        "title": "Plickers",
+        "url": "https://www.plickers.com"
+      }
+    ],
+    "Creare contenuti multimediali": [
+      {
+        "title": "Canva",
+        "url": "https://www.canva.com"
+      },
+      {
+        "title": "Genially",
+        "url": "https://genially.com"
+      },
+      {
+        "title": "BookCreator",
+        "url": "https://bookcreator.com/"
+      },
+      {
+        "title": "Emaze",
+        "url": "https://www.emaze.com/"
+      }
+    ],
+    "Bacheche virtuali e condivisione": [
+      {
+        "title": "Padlet",
+        "url": "https://padlet.com"
+      }
+    ]
+  }
+}
