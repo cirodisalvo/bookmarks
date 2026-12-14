@@ -1200,7 +1200,6 @@
     <!-- Input file nascosto per lo sfondo -->
     <input type="file" id="bg-upload" accept="image/*" class="hidden">
 
-    <script src="mybookmarks.js"></script>
     <script>
         // DOM Elements
         const bgUpload = document.getElementById('bg-upload');
@@ -1424,102 +1423,58 @@
         updateClock();
 
         // ==================== DASHBOARD INIT ====================
+        const BOOKMARKS_FILE = 'mybookmarks.json';
+
         async function init() {
             loadSavedBackground();
             setupPinnedBar();
             try {
-                // Usa la variabile "bookmarks" definita in mybookmarks.js (caricato con <script>)
-                if (typeof bookmarks === 'undefined') {
-                    throw new Error('Variabile "bookmarks" non trovata: controlla che mybookmarks.js sia nella stessa cartella di index.html');
-                }
-                const markdownData = parseMarkdownToData(bookmarks);
-                processData(markdownData);
+                // cache: 'no-store' -> le modifiche al JSON si vedono subito al ricaricamento
+                const res = await fetch(BOOKMARKS_FILE, { cache: 'no-store' });
+                if (!res.ok) throw new Error(`Impossibile leggere ${BOOKMARKS_FILE} (HTTP ${res.status})`);
+                const json = await res.json();
+                renderUI(normalizeData(json));
             } catch (e) {
-                document.getElementById('main-content').innerHTML = "❌ Errore nel caricamento di mybookmarks.js. Verifica che il file sia nella stessa cartella e che tu stia usando un server locale (non apertura diretta del file).<br><small>" + e.message + "</small>";
+                document.getElementById('main-content').innerHTML = "❌ Errore nel caricamento di " + BOOKMARKS_FILE + ". Verifica che il file sia nella stessa cartella di index.html, che il JSON sia valido e che tu stia usando un server locale (non apertura diretta del file).<br><small>" + e.message + "</small>";
                 console.error(e);
             }
         }
 
-        function parseMarkdownToData(markdown) {
-            const lines = markdown.trim().split('\n');
-            const result = [];
-            let currentSection = '';
-            let currentSubsection = '';
-
-            lines.forEach(line => {
-                line = line.trim();
-                
-                if (line.startsWith('# ')) {
-                    currentSection = line.replace('# ', '').trim();
-                    result.push([`#${currentSection}`, '']);
-                }
-                else if (line.startsWith('## ')) {
-                    currentSubsection = line.replace('## ', '').trim();
-                    result.push([`-${currentSubsection}`, '']);
-                }
-                else if (line.startsWith('<!--') && line.endsWith('-->')) {
-                    const separatorName = line
-                        .replace('<!--', '')
-                        .replace('-->', '')
-                        .trim();
-
-                    if (separatorName) {
-                        result.push([`@separator:${separatorName}`, '']);
-                    }
-                }
-                else if (line.startsWith('- [')) {
-                    const match = line.match(/\[(.+?)\]\((.+?)\)/);
-                    if (match) {
-                        result.push([match[1], match[2]]);
-                    }
-                }
-            });
-
-            return result;
-        }
-        function processData(rows) {
+        /*
+         * Converte il JSON nella struttura usata da renderUI:
+         * { "Categoria": { "Sezione": [ {type:'link',title,url} | {type:'separator',title} ] } }
+         *
+         * Formato del JSON:
+         * {
+         *   "Categoria": {
+         *     "Sezione": [
+         *       { "separator": "Nome separatore" },
+         *       { "title": "Nome link", "url": "https://..." }
+         *     ]
+         *   }
+         * }
+         */
+        function normalizeData(json) {
             const dataStructure = {};
-            let currentCat = "Home";
-            let currentSub = "";
-            
-            rows.forEach(row => {
-                let colA = row[0] ? String(row[0]).trim() : "";
-                let colB = row[1] ? String(row[1]).trim() : "";
-                
-                if (colA.startsWith('#')) { 
-                    currentCat = colA.replace('#', '').trim(); 
-                    dataStructure[currentCat] = {}; 
-                    currentSub = "";
-                } 
-                else if (colA.startsWith('-')) { 
-                    let sub = colA.replace('-', '').trim(); 
-                    if (!dataStructure[currentCat]) dataStructure[currentCat] = {}; 
-                    dataStructure[currentCat][sub] = []; 
-                    currentSub = sub;
+            for (const catName in json) {
+                dataStructure[catName] = {};
+                const sections = json[catName] || {};
+                for (const subName in sections) {
+                    const items = Array.isArray(sections[subName]) ? sections[subName] : [];
+                    dataStructure[catName][subName] = items
+                        .map(item => {
+                            if (item && item.separator) {
+                                return { type: 'separator', title: String(item.separator) };
+                            }
+                            if (item && item.title && typeof item.url === 'string' && item.url.startsWith('http')) {
+                                return { type: 'link', title: String(item.title), url: item.url };
+                            }
+                            return null;
+                        })
+                        .filter(Boolean);
                 }
-                else if (colA.startsWith('@separator:')) {
-                    const separatorName = colA.replace('@separator:', '').trim();
-                    
-                    if (currentSub && dataStructure[currentCat][currentSub]) {
-                        dataStructure[currentCat][currentSub].push({
-                            type: 'separator',
-                            title: separatorName
-                        });
-                    }
-                }
-                else if (colA && colB.startsWith('http')) {
-                    const subs = Object.keys(dataStructure[currentCat] || {});
-                    const lastSub = currentSub || subs[subs.length - 1] || "Link";
-                    if (!dataStructure[currentCat][lastSub]) dataStructure[currentCat][lastSub] = [];
-                    dataStructure[currentCat][lastSub].push({ 
-                        type: 'link',
-                        title: colA, 
-                        url: colB 
-                    });
-                }
-            });
-            
-            renderUI(dataStructure);
+            }
+            return dataStructure;
         }
 
         function renderUI(data) {
